@@ -1,0 +1,43 @@
+# --- Build artifacts ---
+/build/
+/bin/
+/obj/
+
+# --- Compiled object files ---
+*.o
+*.obj
+
+# --- Compiled binary executables ---
+*.out
+*.exe
+*.elf
+
+# --- Dependency / intermediate files ---
+*.d
+*.map
+*.a
+*.so
+*.dll
+*.lib
+
+# --- Editor / OS specific files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- Logs and temp files ---
+*.log
+*.tmp
+*.bak
+
+# --- Backup files ---
+*.old
+*.orig
+*.rej
+
+# --- IDE / Editor folders ---
+.vscode/
+.idea/
+*.code-workspace
